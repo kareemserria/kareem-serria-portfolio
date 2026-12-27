@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kareem Mohammed Serria — Website Designer, Front-End Developer, Software &amp; Hardware Engineer, and Student at the Faculty of Computers and Information. For inquiries: 01210544925." />
+  <meta name="theme-color" content="#090a0f" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <title>Kareem Mohammed Serria — Website Designer &amp; Front-End Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__mark">
+        <span>K</span><span>M</span><span>S</span>
+      </div>
+      <div class="preloader__line"><span class="preloader__fill" id="preloaderFill"></span></div>
+      <p class="preloader__label">Crafting the experience</p>
+    </div>
+  </div>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"><span class="cursor__text" id="cursorText"></span></div>
+  </div>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="brand magnetic" data-cursor="Home">
+        <span class="brand__monogram">KMS<span class="brand__dot">.</span></span>
+        <span class="brand__name">Kareem Serria</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary navigation">
+        <a href="#about" class="nav__link"><span>01</span> About</a>
+        <a href="#expertise" class="nav__link"><span>02</span> Expertise</a>
+        <a href="#atmosphere" class="nav__link"><span>03</span> Atmosphere</a>
+        <a href="#process" class="nav__link"><span>04</span> Approach</a>
+        <a href="#contact" class="nav__link"><span>05</span> Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:01210544925" class="btn btn--sm btn--outline magnetic" data-cursor="Call me">
+          <svg class="btn__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 3.5h3l1.2 3.2-1.8 1.4a11 11 0 0 0 5 5l1.4-1.8 3.2 1.2v3a1.5 1.5 0 0 1-1.6 1.5C8.5 16.3 3.7 11.5 3 5.1A1.5 1.5 0 0 1 4.5 3.5Z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>01210544925</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero: animated photo backdrop -->
+    <section class="hero" id="top">
+      <div class="photo-backdrop" data-parallax="0.1" aria-hidden="true">
+        <div class="photo-backdrop__layer photo-backdrop__layer--one"></div>
+        <div class="photo-backdrop__layer photo-backdrop__layer--two"></div>
+        <div class="photo-backdrop__veil"></div>
+      </div>
+      <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero__glow hero__glow--one" data-parallax="0.12" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--two" data-parallax="-0.08" aria-hidden="true"></div>
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="hero__shapes" aria-hidden="true">
+        <span class="hero-shape hero-shape--a"></span>
+        <span class="hero-shape hero-shape--b"></span>
+        <span class="hero-shape hero-shape--c"></span>
+        <span class="hero-shape hero-shape--ring"></span>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="eyebrow reveal" style="--delay: .05s">
+            <span class="eyebrow__pulse"></span>
+            Faculty of Computers and Information · Design &amp; Engineering
+          </div>
+
+          <h1 class="hero__title hero__title--shimmer" aria-label="Kareem Mohammed Serria">
+            <span class="hero__name-line"><span class="char-reveal" data-split>Kareem</span></span>
+            <span class="hero__name-line"><span class="char-reveal" data-split>Mohammed</span></span>
+            <span class="hero__name-line hero__name-line--accent"><span class="char-reveal" data-split>Serria</span><span class="hero__period">.</span></span>
+          </h1>
+
+          <div class="hero__role reveal" style="--delay: .55s">
+            <span class="hero__role-prefix">I am a</span>
+            <span class="typing" id="typing" aria-live="polite"><span class="typing__text"></span><span class="typing__caret"></span></span>
+          </div>
+
+          <p class="hero__lead reveal" style="--delay: .68s">
+            Website designer &amp; front-end developer, software &amp; hardware engineer, and student at the Faculty of Computers and Information — crafting <em>refined, responsive</em> digital experiences with engineering precision.
+          </p>
+
+          <div class="hero__actions reveal" style="--delay: .8s">
+            <a href="#about" class="btn btn--primary magnetic" data-cursor="Explore">
+              <span>Explore My Story</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="tel:01210544925" class="btn btn--ghost magnetic" data-cursor="Call me">
+              <span>Call for Inquiries</span>
+            </a>
+          </div>
+
+          <div class="hero__socials reveal" style="--delay: .92s">
+            <a href="tel:01210544925" data-cursor="Call">Phone · 01210544925</a>
+            <span class="hero__social-sep"></span>
+            <a href="https://wa.me/201210544925" target="_blank" rel="noopener noreferrer" data-cursor="Chat">WhatsApp</a>
+            <span class="hero__social-sep"></span>
+            <a href="https://www.linkedin.com/in/kareem-serria-b83a71456/" target="_blank" rel="noopener noreferrer" data-cursor="LinkedIn">LinkedIn</a>
+            <span class="hero__social-sep"></span>
+            <a href="#contact" data-cursor="Contact">Contact</a>
+          </div>
+        </div>
+
+        <!-- Hero visual: animated identity card -->
+        <div class="hero__visual reveal" style="--delay: .45s" data-tilt>
+          <div class="visual-orbit" aria-hidden="true">
+            <span class="visual-orbit__ring"></span>
+            <span class="visual-orbit__ring visual-orbit__ring--2"></span>
+          </div>
+
+          <div class="identity-card">
+            <div class="identity-card__top">
+              <div class="showcase-card__dots"><i></i><i></i><i></i></div>
+              <span class="showcase-card__file">kareem.serria — profile</span>
+              <span class="showcase-card__badge">LIVE</span>
+            </div>
+            <div class="identity-card__body">
+              <div class="identity-card__mark">K<span>M</span>S<span class="identity-card__dot">.</span></div>
+              <p class="identity-card__label">Website Designer &amp; Front-End Developer</p>
+              <div class="identity-card__chips">
+                <span>Design</span><span>Front-End</span><span>Software</span><span>Hardware</span>
+              </div>
+              <div class="identity-card__line">
+                <span>Faculty of Computers and Information</span>
+                <i></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-badge float-badge--one" data-float="1">
+            <span class="float-badge__icon">✦</span>
+            <span><strong>Design</strong><small>UI / UX &amp; Visual Systems</small></span>
+          </div>
+          <div class="float-badge float-badge--two" data-float="2">
+            <span class="float-badge__icon">&lt;/&gt;</span>
+            <span><strong>Engineering</strong><small>Software &amp; Hardware</small></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__sparkles" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+
+      <div class="hero__bottom container">
+        <div class="scroll-cue">
+          <span class="scroll-cue__mouse"><i></i></span>
+          <span>Scroll to discover</span>
+        </div>
+        <div class="hero__coords">For inquiries &nbsp;·&nbsp; 01210544925</div>
+      </div>
+    </section>
+
+    <!-- Wave divider -->
+    <div class="wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,40 C120,80 240,80 360,58 C480,36 600,-8 720,20 C840,48 960,92 1080,74 C1200,56 1320,10 1440,34 L1440,90 L0,90 Z" fill="currentColor"/></svg>
+    </div>
+
+    <!-- Marquee -->
+    <div class="marquee reveal" aria-hidden="true">
+      <div class="marquee__track">
+        <span>WEBSITE DESIGN <b>✦</b> FRONT-END DEVELOPMENT <b>✦</b> SOFTWARE &amp; HARDWARE ENGINEERING <b>✦</b> FACULTY OF COMPUTERS AND INFORMATION <b>✦</b> MOTION &amp; INTERACTION <b>✦</b></span>
+        <span>WEBSITE DESIGN <b>✦</b> FRONT-END DEVELOPMENT <b>✦</b> SOFTWARE &amp; HARDWARE ENGINEERING <b>✦</b> FACULTY OF COMPUTERS AND INFORMATION <b>✦</b> MOTION &amp; INTERACTION <b>✦</b></span>
+      </div>
+    </div>
+
+    <!-- About / Biography -->
+    <section class="section section--about" id="about">
+      <div class="photo-backdrop photo-backdrop--subtle photo-backdrop--about" aria-hidden="true">
+        <div class="photo-backdrop__layer photo-backdrop__layer--two"></div>
+        <div class="photo-backdrop__veil"></div>
+      </div>
+      <div class="ambient ambient--about" aria-hidden="true">
+        <span class="ambient__orb ambient__orb--a"></span>
+        <span class="ambient__orb ambient__orb--b"></span>
+      </div>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">01 / Biography</span>
+          <h2 class="section-title" data-split-lines>The person behind <em>the pixels.</em></h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__snapshot reveal" style="--delay: .1s" data-tilt>
+            <div class="snapshot-card">
+              <div class="snapshot-card__ring" aria-hidden="true"></div>
+              <div class="snapshot-card__mark">K<span>M</span>S<span class="snapshot-card__dot">.</span></div>
+              <span class="snapshot-card__tag">Profile Snapshot</span>
+              <div class="snapshot-card__rows">
+                <div><span>Name</span><strong>Kareem Mohammed Serria</strong></div>
+                <div><span>Design</span><strong>Website Designer</strong></div>
+                <div><span>Code</span><strong>Front-End Developer</strong></div>
+                <div><span>Systems</span><strong>Software &amp; Hardware Engineer</strong></div>
+                <div><span>Study</span><strong>Faculty of Computers and Information</strong></div>
+              </div>
+              <div class="snapshot-card__corner snapshot-card__corner--tl" aria-hidden="true"></div>
+              <div class="snapshot-card__corner snapshot-card__corner--br" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="about__text">
+            <p class="about__lead reveal" style="--delay: .15s">
+              I'm <strong>Kareem Mohammed Serria</strong> — a website designer, front-end developer, software &amp; hardware engineer, and a student at the Faculty of Computers and Information.
+            </p>
+            <p class="reveal" style="--delay: .25s">
+              I work where visual craft meets engineering. On the design side, I shape layouts, typography, color, and motion into interfaces that feel distinct and intentional. On the development side, I turn those ideas into clean, accessible, responsive code that performs beautifully on every screen.
+            </p>
+            <p class="reveal" style="--delay: .35s">
+              My software &amp; hardware engineering perspective means I care about what happens beneath the surface too — from sound logic and system thinking to reliable, well-built technology. As a student at the Faculty of Computers and Information, I'm constantly sharpening those foundations and bringing a curious, detail-first mindset to every piece of work.
+            </p>
+
+            <div class="about__pillars reveal" style="--delay: .45s">
+              <div class="pillar">
+                <span class="pillar__num">01</span>
+                <div><h3>Design with intention</h3><p>Every layout serves the message, never the opposite.</p></div>
+              </div>
+              <div class="pillar">
+                <span class="pillar__num">02</span>
+                <div><h3>Engineer with depth</h3><p>Software and hardware thinking behind every build.</p></div>
+              </div>
+              <div class="pillar">
+                <span class="pillar__num">03</span>
+                <div><h3>Always learning</h3><p>Growing daily at the Faculty of Computers and Information.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats reveal" data-stagger>
+          <div class="stat" style="--delay:.05s"><span class="stat__value" data-count="4">0</span><span class="stat__label">Core disciplines<br />Design · Front-End · Software · Hardware</span></div>
+          <div class="stat" style="--delay:.15s"><span class="stat__value">FCI</span><span class="stat__label">Student at the Faculty of<br />Computers and Information</span></div>
+          <div class="stat" style="--delay:.25s"><span class="stat__value" data-count="100" data-suffix="%">0</span><span class="stat__label">Responsive, mobile-first<br />design thinking</span></div>
+          <div class="stat" style="--delay:.35s"><span class="stat__value">Direct</span><span class="stat__label">For inquiries<br /><a href="tel:01210544925">01210544925</a></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expertise -->
+    <section class="section section--expertise" id="expertise">
+      <div class="ambient ambient--expertise" aria-hidden="true">
+        <span class="ambient__orb ambient__orb--c"></span>
+        <span class="ambient__gridlines"></span>
+      </div>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">02 / Expertise</span>
+          <h2 class="section-title" data-split-lines>What I bring to <em>the table.</em></h2>
+          <p class="section-sub">Four connected disciplines — from the first visual sketch to clean code and reliable systems.</p>
+        </div>
+
+        <div class="expertise__grid">
+          <article class="discipline reveal" style="--delay: .05s" data-tilt data-cursor="Design"><span class="discipline__glow" aria-hidden="true"></span>
+            <div class="discipline__icon">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="8" stroke="currentColor" stroke-width="1.5"/><path d="M6 18h36M18 18v24" stroke="currentColor" stroke-width="1.5"/><circle cx="30" cy="30" r="5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <span class="discipline__tag">01 — Visual Craft</span>
+            <h3>Website Design</h3>
+            <p>Distinctive, intuitive interfaces shaped around hierarchy, rhythm, and brand personality.</p>
+            <ul class="skill-list">
+              <li><span>UI &amp; UX Design</span><em>Core</em><i style="--level:94%"></i></li>
+              <li><span>Typography &amp; Layout</span><em>Core</em><i style="--level:92%"></i></li>
+              <li><span>Responsive Visual Systems</span><em>Focus</em><i style="--level:90%"></i></li>
+              <li><span>Motion &amp; Micro-interactions</span><em>Focus</em><i style="--level:88%"></i></li>
+            </ul>
+          </article>
+
+          <article class="discipline reveal" style="--delay: .14s" data-tilt data-cursor="Code"><span class="discipline__glow" aria-hidden="true"></span>
+            <div class="discipline__icon">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M16 14 6 24l10 10M32 14l10 10-10 10M27 10l-6 28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="discipline__tag">02 — Engineering</span>
+            <h3>Front-End Development</h3>
+            <p>Fast, accessible, pixel-accurate builds that turn static designs into living products.</p>
+            <ul class="skill-list">
+              <li><span>HTML5 &amp; Semantic Markup</span><em>Core</em><i style="--level:96%"></i></li>
+              <li><span>CSS3 &amp; Modern Layouts</span><em>Core</em><i style="--level:94%"></i></li>
+              <li><span>JavaScript (ES6+)</span><em>Focus</em><i style="--level:90%"></i></li>
+              <li><span>Responsive &amp; Animated UI</span><em>Focus</em><i style="--level:90%"></i></li>
+            </ul>
+          </article>
+
+          <article class="discipline reveal" style="--delay: .23s" data-tilt data-cursor="Software"><span class="discipline__glow" aria-hidden="true"></span>
+            <div class="discipline__icon">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="8" y="10" width="32" height="24" rx="4" stroke="currentColor" stroke-width="1.5"/><path d="M16 40h16M24 34v6M15 20l4 3-4 3M23 26h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="discipline__tag">03 — Computing</span>
+            <h3>Software Engineering</h3>
+            <p>Academic grounding in computing paired with structured problem-solving and clean logic.</p>
+            <ul class="skill-list">
+              <li><span>Algorithms &amp; Problem Solving</span><em>Focus</em><i style="--level:88%"></i></li>
+              <li><span>Data Structures</span><em>Focus</em><i style="--level:86%"></i></li>
+              <li><span>Programming Fundamentals</span><em>Core</em><i style="--level:90%"></i></li>
+              <li><span>Version Control &amp; Workflow</span><em>Hands-on</em><i style="--level:85%"></i></li>
+            </ul>
+          </article>
+
+          <article class="discipline reveal" style="--delay: .32s" data-tilt data-cursor="Hardware"><span class="discipline__glow" aria-hidden="true"></span>
+            <div class="discipline__icon">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="7" y="12" width="34" height="24" rx="5" stroke="currentColor" stroke-width="1.5"/><rect x="13" y="18" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M31 19h5M31 24h5M31 29h5M18 40v4M30 40v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <span class="discipline__tag">04 — Systems</span>
+            <h3>Hardware Engineering</h3>
+            <p>Understanding the physical side of technology — components, assembly, and troubleshooting.</p>
+            <ul class="skill-list">
+              <li><span>Computer Components &amp; Assembly</span><em>Hands-on</em><i style="--level:90%"></i></li>
+              <li><span>Systems Maintenance</span><em>Hands-on</em><i style="--level:88%"></i></li>
+              <li><span>Hardware Troubleshooting</span><em>Focus</em><i style="--level:86%"></i></li>
+              <li><span>Electronics Fundamentals</span><em>Focus</em><i style="--level:84%"></i></li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="tech-row reveal">
+          <span class="tech-row__label">Toolkit</span>
+          <div class="tech-row__items">
+            <span>Figma</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span>
+            <span>Git</span><span>Responsive Design</span><span>Motion</span><span>Algorithms</span>
+            <span>Data Structures</span><span>Computer Systems</span><span>Hardware Diagnostics</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Atmosphere: full-bleed animated photo background -->
+    <section class="atmosphere" id="atmosphere">
+      <div class="photo-backdrop photo-backdrop--cinematic" aria-hidden="true">
+        <div class="photo-backdrop__layer photo-backdrop__layer--one"></div>
+        <div class="photo-backdrop__layer photo-backdrop__layer--two"></div>
+        <div class="photo-backdrop__veil"></div>
+      </div>
+      <div class="atmosphere__content container reveal">
+        <span class="section-index">03 / Atmosphere</span>
+        <h2 class="atmosphere__title" data-split-lines>Design in view. <em>Engineering in motion.</em></h2>
+        <p class="atmosphere__sub">A quiet backdrop in constant motion — where visual craft and technical thinking meet.</p>
+        <div class="atmosphere__bars" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section section--process" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">04 / Approach</span>
+          <h2 class="section-title" data-split-lines>How ideas <em>become real.</em></h2>
+        </div>
+
+        <div class="process">
+          <div class="process__rail" aria-hidden="true"><span class="process__rail-fill" id="processRail"></span></div>
+          <ol class="process__list">
+            <li class="process__step reveal">
+              <span class="process__dot">01</span>
+              <div class="process__body">
+                <h3>Listen &amp; Define</h3>
+                <p>Understand the goal, the audience, and the story. Establish a clear direction before a single line is drawn.</p>
+              </div>
+            </li>
+            <li class="process__step reveal" style="--delay: .08s">
+              <span class="process__dot">02</span>
+              <div class="process__body">
+                <h3>Design &amp; Prototype</h3>
+                <p>Build the visual language, layout system, and interaction flow — then refine until every detail feels right.</p>
+              </div>
+            </li>
+            <li class="process__step reveal" style="--delay: .16s">
+              <span class="process__dot">03</span>
+              <div class="process__body">
+                <h3>Develop &amp; Animate</h3>
+                <p>Turn the design into clean, responsive code with purposeful motion, strong accessibility, and fast load times.</p>
+              </div>
+            </li>
+            <li class="process__step reveal" style="--delay: .24s">
+              <span class="process__dot">04</span>
+              <div class="process__body">
+                <h3>Test &amp; Deliver</h3>
+                <p>Check across devices, fine-tune performance, and hand over a site ready to make a lasting impression.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--contact" id="contact">
+      <div class="contact__glow" aria-hidden="true"></div>
+      <div class="ambient ambient--contact" aria-hidden="true">
+        <span class="ambient__orb ambient__orb--d"></span>
+        <span class="ambient__orb ambient__orb--e"></span>
+      </div>
+      <div class="container contact__inner">
+        <div class="contact__intro reveal">
+          <span class="section-index">05 / Contact</span>
+          <h2 class="section-title" data-split-lines>Let's build something <em>remarkable.</em></h2>
+          <p class="section-sub">Have a project in mind, a question, or just want to say hello? Reach out directly for inquiries.</p>
+
+          <span class="contact__label">Phone number for inquiries</span>
+          <a href="tel:01210544925" class="contact__email magnetic" data-cursor="Call" id="copyPhone">
+            <span>01210544925</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 3.5h3l1.2 3.2-1.8 1.4a11 11 0 0 0 5 5l1.4-1.8 3.2 1.2v3a1.5 1.5 0 0 1-1.6 1.5C9.1 16.8 3.2 10.9 2.5 5A1.5 1.5 0 0 1 4 3.5h2.6Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <span class="contact__copied" id="copiedNote" role="status" aria-live="polite">Number copied to clipboard</span>
+
+          <div class="contact__socials reveal" style="--delay: .2s">
+            <a href="tel:01210544925" class="btn btn--primary btn--sm magnetic" data-cursor="Call">
+              <span>Call Now</span>
+            </a>
+            <a href="https://wa.me/201210544925" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm magnetic" data-cursor="Chat">
+              <span>WhatsApp Me</span>
+            </a>
+            <a href="https://www.linkedin.com/in/kareem-serria-b83a71456/" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm magnetic" data-cursor="LinkedIn">
+              <svg class="btn__icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.02 2.02 0 1 0 0 4.04 2.02 2.02 0 0 0 0-4.04ZM3.2 9h3.56v8H3.2V9Zm5.7 0h3.41v1.09h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45V17h-3.56v-3.86c0-.92-.02-2.1-1.28-2.1-1.28 0-1.48 1-1.48 2.03V17H8.9V9Z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <button type="button" class="btn btn--ghost btn--sm magnetic" id="copyPhoneBtn" data-cursor="Copy">
+              <span>Copy Number</span>
+            </button>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" style="--delay: .15s" id="contactForm" novalidate>
+          <h3 class="contact-form__title">Send a quick inquiry</h3>
+          <p class="contact-form__sub">Your message opens in WhatsApp, ready to send to 01210544925.</p>
+          <div class="form-row">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Doe" required autocomplete="name" />
+          </div>
+          <div class="form-row">
+            <label for="subject">What do you need?</label>
+            <select id="subject" name="subject">
+              <option value="Website Design">Website Design</option>
+              <option value="Front-End Development">Front-End Development</option>
+              <option value="Design + Development">Design + Development</option>
+              <option value="Software / Hardware Inquiry">Software / Hardware Inquiry</option>
+              <option value="Collaboration">Collaboration</option>
+              <option value="Something else">Something else</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="message">Tell me about it</label>
+            <textarea id="message" name="message" rows="4" placeholder="A few words about your idea, timeline, and goals..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full magnetic" data-cursor="Send">
+            <span>Send via WhatsApp</span>
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__monogram">KMS<span class="brand__dot">.</span></span>
+        <p>Kareem Mohammed Serria<br />Website Designer · Front-End Developer · Software &amp; Hardware Engineer<br />Student at the Faculty of Computers and Information</p>
+      </div>
+      <div class="footer__meta">
+        <span>Inquiries: <a href="tel:01210544925">01210544925</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/kareem-serria-b83a71456/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span>
+        <span>&copy; <span id="year">2026</span> Kareem Mohammed Serria. All rights reserved.</span>
+        <span>Designed &amp; built with care ✦</span>
+      </div>
+      <a href="#top" class="back-top magnetic" aria-label="Back to top" data-cursor="Top">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
